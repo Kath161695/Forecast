@@ -1,0 +1,201 @@
+/* 🎨 Overall Page Setup */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #cbb4ff, #f3e8ff, #e8defb);
+  color: #1b1b1b;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-x: hidden;
+}
+
+/* 🌤 App Container */
+.app {
+  text-align: center;
+  margin-top: 80px;
+  background: rgba(255, 255, 255, 0.35);
+  padding: 50px 70px;
+  border-radius: 25px;
+  box-shadow: 0 12px 40px rgba(123, 31, 162, 0.25);
+  backdrop-filter: blur(20px);
+  transition: all 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.app:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 50px rgba(123, 31, 162, 0.3);
+}
+
+/* 🌈 Title */
+.title {
+  color: #4a0072;
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-shadow: 1px 2px 6px rgba(100, 0, 150, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.title::before {
+  content: "☁️";
+  animation: floatCloud 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatCloud {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-5px);
+  }
+}
+
+/* 🔍 Search Box */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  padding: 12px 15px;
+  width: 230px;
+  border-radius: 10px;
+  border: 2px solid #a36bff;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #777;
+}
+
+input:focus {
+  outline: none;
+  border-color: #7f00ff;
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.4);
+  background: #fff;
+}
+
+button {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #7f00ff, #b066ff);
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(120, 0, 255, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #9c27b0, #b86cff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(156, 39, 176, 0.4);
+}
+
+/* 🌦 Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 30px 40px;
+  display: inline-block;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.6s ease;
+  border: 1px solid rgba(220, 190, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: scale(1.02);
+}
+
+/* 🌤 City Name */
+.weather-card h2 {
+  color: #4b0082;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* ☀️ Weather Icon */
+.icon {
+  text-align: center;
+  font-size: 4.5rem;
+  margin: 10px 0 20px;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+}
+
+/* 📋 Weather Details */
+.weather-details {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #222;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.weather-details p {
+  margin: 4px 0;
+  transition: color 0.3s ease;
+}
+
+.weather-details p:hover {
+  color: #7f00ff;
+}
+
+/* 🗓 Date */
+.date {
+  text-align: center;
+  color: #5a5a5a;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* ⚠️ Error Message */
+.error {
+  color: #d90429;
+  font-weight: bold;
+  margin-top: 10px;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* ✨ Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
